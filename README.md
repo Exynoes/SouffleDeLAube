@@ -46,3 +46,4 @@ Cégep de Sorel-Tracy.
 - Moteur et personnages de base : Unreal Engine (Epic Games), Manny et Quinn.
 - Animations : Mixamo (Adobe).
 - Décor : Stylized Japanese Street et autres ressources Fab / Quixel Megascans.
+- Katana : « Katana » par Joan Lahoz (Fab), licence Creative Commons CC-BY.
